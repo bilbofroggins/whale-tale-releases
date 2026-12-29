@@ -1,2 +1,5 @@
-# whale-tale-releases
-What the newest version of Whale Tale on TestFlight is. The app reads latest.json here to check for updates.
+# Whale Tale
+
+Downloads of Whale Tale, a Mac app for writing screenplays and stories. The app finds its updates here.
+
+Get `WhaleTale.zip` from the [newest release](https://github.com/bilbofroggins/whale-tale-releases/releases/latest). It needs macOS 26. The first time, macOS blocks the app: choose Open Anyway in System Settings > Privacy & Security.
